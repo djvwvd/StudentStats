@@ -12,11 +12,11 @@ def main():
     """
     Fonction principale pour tester les statistiques.
     """
-    notes = [12, 15, 9, 18, 14]
+    notez = [12, 15, 9, 18, 14]
 
-    print("Moyenne :", calcul_moyenne(notes))
-    print("Maximum :", trouver_max(notes))
-    print("Minimum :", trouver_min(notes))
+    print("Moyenne :", calcul_moyenne(notez))
+    print("Maximum :", trouver_max(notez))
+    print("Minimum :", trouver_min(notez))
 
 
 if __name__ == "__main__":
