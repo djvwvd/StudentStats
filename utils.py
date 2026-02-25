@@ -47,7 +47,7 @@ def trouver_max(liste_notes):
 
 def trouver_min(liste_notes):
     """
-    Retourne la note minimale d'une liste.
+    Retourne la note minimale d'une list.
 
     Args:
         liste_notes (list): liste de nombres (int ou float).
