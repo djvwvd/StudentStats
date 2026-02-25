@@ -2,22 +2,62 @@
 Module contenant les fonctions de calcul statistique.
 """
 
+"""
+Module utils pour le projet StudentStats.
+Contient les fonctions de calcul statistique sur une liste de notes.
+"""
+
+
 def calcul_moyenne(liste_notes):
     """
-    Calcule la moyenne des notes.
+    Calcule la moyenne d'une liste de notes.
+
     Args:
-        liste_notes (list): Liste de notes.
+        liste_notes (list): liste de nombres (int ou float).
+
     Returns:
-        float: Moyenne calculée.
+        float: moyenne des notes.
     """
-    pass
+    if len(liste_notes) == 0:
+        return 0.0
+
+    somme = sum(liste_notes)
+    moyenne = somme / len(liste_notes)
+
+    return moyenne
+
 
 def trouver_max(liste_notes):
     """
-    Trouve la note maximale.
+    Retourne la note maximale d'une liste.
+
     Args:
-        liste_notes (list): Liste de notes.
+        liste_notes (list): liste de nombres (int ou float).
+
     Returns:
-        float: Note la plus haute.
+        float: valeur maximale de la liste.
     """
-    pass
+    if len(liste_notes) == 0:
+        return 0.0
+
+    maximum = max(liste_notes)
+
+    return maximum
+
+
+def trouver_min(liste_notes):
+    """
+    Retourne la note minimale d'une liste.
+
+    Args:
+        liste_notes (list): liste de nombres (int ou float).
+
+    Returns:
+        float: valeur minimale de la liste.
+    """
+    if len(liste_notes) == 0:
+        return 0.0
+
+    minimum = min(liste_notes)
+
+    return minimum
